@@ -1,0 +1,20 @@
+{
+  "memories": [],
+  "reminders": [
+    {
+      "text": "meeting",
+      "at": "2025-11-06T12:00:00",
+      "created": "2025-11-05T21:44:31.719239"
+    }
+  ],
+  "goals": [],
+  "habits": {},
+  "todos": [
+    {
+      "task": "build an ai agent",
+      "created": "2025-11-05T21:45:09.341263",
+      "done": false
+    }
+  ],
+  "user_name": "nithin"
+}
