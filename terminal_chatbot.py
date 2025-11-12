@@ -1,10 +1,11 @@
-# terminal_chatbot.py
+ # terminal_chatbot.py
 import json
 import os
 import time
 import datetime
 import random
 import readline   # nicer input experience
+import re
 
 MEM_FILE = "memory.json"
 
@@ -268,6 +269,8 @@ def handle_input(state, user):
             allowed = "0123456789+-*/(). %"
             if any(c.isalpha() for c in expr):
                 return "Only arithmetic allowed in calculate."
+            # Preprocess to handle implicit multiplication like 5(120+25)
+            expr = re.sub(r'(\d)\(', r'\1*(', expr)
             result = eval(expr, {"__builtins__": {}}, {})
             return f"Result: {result}"
         except Exception as e:

@@ -1,13 +1,22 @@
 {
   "memories": [],
-  "reminders": [
+  "reminders": [],
+  "goals": [
     {
-      "text": "meeting",
-      "at": "2025-11-06T12:00:00",
-      "created": "2025-11-05T21:44:31.719239"
+      "text": "complete python basics learning",
+      "created": "2025-11-12T18:44:38.424756",
+      "target_date": null,
+      "completed": true,
+      "completed_at": "2025-11-12T18:45:07.924851"
+    },
+    {
+      "text": "complete react basics learning",
+      "created": "2025-11-12T18:44:47.841444",
+      "target_date": null,
+      "completed": true,
+      "completed_at": "2025-11-12T18:45:14.147836"
     }
   ],
-  "goals": [],
   "habits": {},
   "todos": [
     {
